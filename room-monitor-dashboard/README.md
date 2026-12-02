@@ -30,14 +30,8 @@ Initial UI Sketch
 [View the SECS Room Condition Monitoring Dashboard](https://afell1.github.io/SECS-Room-Condition-Monitoring-Dashboard/)
 
 ## Setup & Run Instructions
-1. Download or clone the project from GitHub.
-2. Open the project folder and terminal.
-3. Install the required dependencies: ```npm install```
-4. Start the application: ```npm run dev```
-5. Open the local URL provided in the terminal in your web browser.
+1. View at live prototype link.
 
-## Component Overview & Mock Data
-The prototype currently uses mock data stored in `data.js` to simulate sensor readings.
+## System Architecture
+<img width="1159" height="297" alt="System Architecture" src="https://github.com/user-attachments/assets/db8a6831-dbc0-46f0-b2c5-48b58dea543f" />
 
-- **readings:** Array of temperature and humidity readings. Each reading includes an ID, room, temperature (°F), relative humidity (%), and timestamp.
-- **rooms:** Array of monitored rooms used to populate the room selection dropdown.
